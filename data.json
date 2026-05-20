@@ -1,0 +1,256 @@
+{
+    "name": "Nandhu Kishore",
+
+    "tagline": "Systems Programmer • Full Stack Developer • Linux Enthusiast",
+
+    "about": "B.Sc. Software Systems student with hands-on experience in systems programming, backend engineering, Linux tooling, and full-stack development. I build low-level systems, terminal applications, and scalable web platforms using modern technologies including Rust, C, Spring Boot, and Next.js.",
+
+    "hero_image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=2000&auto=format&fit=crop",
+
+    "skills": {
+
+        "Languages": [
+
+            {
+                "name": "Python",
+                "icon": "󰌠",
+                "level": 90
+            },
+
+            {
+                "name": "Java",
+                "icon": "",
+                "level": 88
+            },
+
+            {
+                "name": "Rust",
+                "icon": "󱘗",
+                "level": 82
+            },
+
+            {
+                "name": "C",
+                "icon": "",
+                "level": 84
+            },
+
+            {
+                "name": "JavaScript",
+                "icon": "󰌞",
+                "level": 80
+            },
+
+            {
+                "name": "TypeScript",
+                "icon": "󰛦",
+                "level": 76
+            },
+
+            {
+                "name": "x86 Assembly",
+                "icon": "󰘧",
+                "level": 72
+            },
+
+            {
+                "name": "SQL",
+                "icon": "󰆼",
+                "level": 80
+            }
+        ],
+
+        "Frameworks": [
+
+            {
+                "name": "Spring Boot",
+                "icon": "",
+                "level": 86
+            },
+
+            {
+                "name": "FastAPI",
+                "icon": "󰡄",
+                "level": 82
+            },
+
+            {
+                "name": "React",
+                "icon": "󰜈",
+                "level": 78
+            },
+
+            {
+                "name": "Next.js",
+                "icon": "󰟓",
+                "level": 80
+            },
+
+            {
+                "name": "Textual",
+                "icon": "󰆍",
+                "level": 84
+            }
+        ],
+
+        "Tools": [
+
+            {
+                "name": "Docker",
+                "icon": "󰡨",
+                "level": 74
+            },
+
+            {
+                "name": "Git",
+                "icon": "󰊢",
+                "level": 90
+            },
+
+            {
+                "name": "Linux",
+                "icon": "󰌽",
+                "level": 92
+            },
+
+            {
+                "name": "PostgreSQL",
+                "icon": "󱤢",
+                "level": 80
+            },
+
+            {
+                "name": "SQLite",
+                "icon": "󰆼",
+                "level": 82
+            },
+
+            {
+                "name": "Bash",
+                "icon": "",
+                "level": 88
+            },
+
+            {
+                "name": "PortAudio",
+                "icon": "󰕾",
+                "level": 72
+            },
+
+            {
+                "name": "ncurses",
+                "icon": "",
+                "level": 78
+            }
+        ],
+
+        "Domains": [
+
+            {
+                "name": "Systems Programming",
+                "icon": "󰍛",
+                "level": 88
+            },
+
+            {
+                "name": "Backend Development",
+                "icon": "󰒋",
+                "level": 86
+            },
+
+            {
+                "name": "Terminal UI",
+                "icon": "󰆍",
+                "level": 84
+            },
+
+            {
+                "name": "Audio Processing",
+                "icon": "󰕾",
+                "level": 70
+            },
+
+            {
+                "name": "Data Analysis",
+                "icon": "󰈮",
+                "level": 72
+            }
+        ]
+    },
+
+    "projects": [
+
+        {
+            "title": "Academic Resume Builder",
+
+            "short_description": "Full-stack resume generation platform",
+
+            "description": "Built a full-stack resume builder using Next.js 16 and Spring Boot 3.2 with PostgreSQL integration. Implemented JWT authentication, BCrypt password hashing, Auth0 integration, structured resume sections, and live preview/export functionality.",
+
+            "github": "https://github.com/NandhuKishore-18406",
+
+            "live": "https://example.com",
+
+            "images": [
+                "https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1600&auto=format&fit=crop"
+            ]
+        },
+
+        {
+            "title": "LADAS — Linux Audio Detection & Analysis System",
+
+            "short_description": "Real-time audio signal analysis system",
+
+            "description": "Developed a real-time audio processing pipeline in C using PortAudio for microphone capture and RMS-based signal analysis. Implemented an x86 assembly powered state-machine classifier and visualized live audio events using an ncurses terminal dashboard.",
+
+            "github": "https://github.com/NandhuKishore-18406",
+
+            "live": "https://example.com",
+
+            "images": [
+                "https://images.unsplash.com/photo-1511379938547-c1f69419868d?q=80&w=1600&auto=format&fit=crop"
+            ]
+        },
+
+        {
+            "title": "Rust Terminal Text Editor with AI Agent",
+
+            "short_description": "AI-assisted terminal text editor",
+
+            "description": "Built a terminal-based text editor in Rust using Ratatui, Tokio, and Ropey. Integrated OpenCode as an agentic sidecar capable of applying diff-based edits directly to the rope buffer for seamless in-editor AI-assisted modifications.",
+
+            "github": "https://github.com/NandhuKishore-18406",
+
+            "live": "https://example.com",
+
+            "images": [
+                "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1600&auto=format&fit=crop"
+            ]
+        },
+
+        {
+            "title": "MPD Music Player — TUI with Tracking & Recommendations",
+
+            "short_description": "Terminal music player with recommendation engine",
+
+            "description": "Developed a terminal music player using Python, Textual, MPD, and SQLite. Features include album art rendering, playback controls, listening history analytics, and a recommendation engine based on play frequency, skip behavior, and metadata similarity.",
+
+            "github": "https://github.com/NandhuKishore-18406",
+
+            "live": "https://example.com",
+
+            "images": [
+                "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?q=80&w=1600&auto=format&fit=crop"
+            ]
+        }
+    ],
+
+    "contact": {
+
+        "GitHub": "https://github.com/NandhuKishore-18406",
+
+        "LinkedIn": "https://linkedin.com/in/nandhu-kishore",
+
+        "Email": "mailto:nandhukishore18406@gmail.com"
+    }
+}
